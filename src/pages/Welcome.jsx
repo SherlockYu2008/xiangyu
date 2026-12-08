@@ -1,4 +1,4 @@
-﻿import { useState } from 'react'
+import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import Icon, { Mark } from '../components/Icon'
 import { Aurora } from '../components/FX'
@@ -157,14 +157,6 @@ export default function Welcome() {
                   <b>{p.title}</b>
                   <span>{p.text}</span>
                 </div>
-              ))}
-            </div>
-            <div className="welcome__alts">
-              <span>备选名：</span>
-              {BRAND.alts.map((a) => (
-                <Tag key={a.name} tone="plain" title={a.note}>
-                  {a.name}
-                </Tag>
               ))}
             </div>
           </div>

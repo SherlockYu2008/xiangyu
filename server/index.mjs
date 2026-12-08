@@ -274,7 +274,7 @@ function readBody(req) {
     let raw = ''
     req.on('data', (c) => {
       raw += c
-      if (raw.length > 20e6) reject(new Error('too large'))
+      if (raw.length > 30e6) reject(new Error('too large'))
     })
     req.on('end', () => {
       try {

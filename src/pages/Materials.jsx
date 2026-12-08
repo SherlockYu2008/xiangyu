@@ -60,7 +60,7 @@ export default function Materials() {
     const f = e.target.files?.[0]
     e.target.value = ''
     if (!f) return
-    if (f.size > 8 * 1024 * 1024) return toast('文件别超过 8MB')
+    if (f.size > 20 * 1024 * 1024) return toast('文件别超过 20MB')
     setBusy(true)
     try {
       const dataUrl = await readAsDataUrl(f)
@@ -202,7 +202,7 @@ export default function Materials() {
         open={open}
         onClose={() => setOpen(false)}
         title="上传资料"
-        subtitle="支持 PDF / Word / PPT / 图片 / ZIP，单个不超过 8MB"
+        subtitle="支持 PDF / Word / PPT / 图片 / ZIP，单个不超过 20MB"
         width={560}
         footer={
           <div className="modal__actions">
